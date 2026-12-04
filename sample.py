@@ -1,1 +1,1 @@
-print("Hello world, this is sample python program")
+print("Hello world, this is example of jenkins file")
